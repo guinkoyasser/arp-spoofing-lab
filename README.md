@@ -31,11 +31,8 @@ Trois machines virtuelles (VMware Workstation, réseau Host-only isolé) :
 
 ## Contenu du dépôt
 
-```
-├── rapport/
-│   └── Rapport_ARP_Spoofing_MITM.pdf     ← rapport complet (29 pages)
-└── captures/                              ← captures d'écran annotées du laboratoire
-```
+- `Rapport_ARP_Spoofing_MITM.pdf` — rapport complet (29 pages)
+- `Captures_ARP_Spoofing.zip` — 26 captures d'écran annotées du laboratoire, dans l'ordre du rapport
 
 ## Outils utilisés
 
